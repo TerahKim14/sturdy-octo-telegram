@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body class="bg-[#f5f1e9] justify-center-min-h-screen font-serif">
+    
+    <!--Navbar--->
+    <header class="flex justify-between item-center px-10 py-6 bg-[#f5f1e9]">
+        <h1 class="font-bold text-lg">Tech<span class="italic text-[#9c8a60]">Bit</span></h1>
+        <button class="md:hidden focus:outline-none" id="menu-toggle" aria-label="Toggle Menu">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+        <nav class="hidden md:flex space-x-8 text-sm" id="navbar">
+            <a href="Hero.html" class="hover:underline hover:text-[#9c8a60]">Home</a>
+            <a href="blog lifesytle.html" class="hover:underline hover:text-[#9c8a60]">Blog</a>
+            <a href="about.html" class="hover:underline hover:text-[#9c8a60]">About</a>
+            <a href="contact.html" class="hover:underline hover:text-[#9c8a60]">Contact</a>
+        </nav>
+        <div class="flex item-center space-x-4 hidden md:flex items-center space-x-4">
+            <a href="#"><i class="fab fa-x"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <button class="border border-gray-800 px-4 py-1 rounded text-sm hover:bg-[#9c8a60] hover:text-white">Subscribe</button>
+        </div>
+    </header>
+    <!-- Mobile Menu -->
+    <div class="hidden bg-[#f5f1e9] px-4 py-4 border-t border-gray-200 md:hidden" id="mobile-menu">
+        <nav class="flex flex-col space-y-4 text-sm">
+            <a href="Hero.html" class="hover:underline hover:text-[#9c8a60]">Home</a>
+            <a href="blog lifesytle.html" class="hover:underline hover:text-[#9c8a60]">Blog</a>
+            <a href="about.htmt" class="hover:underline hover:text-[#9c8a60]">About</a>
+            <a href="contact.html" class="hover:underline hover:text-[#9c8a60]">Contact</a>
+            <div class="flex justify-center space-x-4">
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <button class="border border-gray-800 px-4 py-1 rounded text-sm hover:bg-[#9c8a60] hover:text-white w-full">Subscribe</button>
+        </nav>
+    </div>
+    <section class="max-w-4xl mx-auto px-6 py-20 text-center">
+
+        <!-- HEADING -->
+        <h1 class="text-5xl font-serif font-semibold text-[#7a6a45] mb-4 italic">
+          say hello!
+        </h1>
+    
+        <!-- PROFILE IMAGE -->
+        <div class="flex justify-center mb-6">
+          <img src="img/Author.jpg" alt="Profile" class="w-24 h-24 rounded-full object-cover shadow-md"  >
+        </div>
+    
+        <!-- SUBTEXT -->
+        <p class="text-gray-700 mb-12">
+          Contact me to find out more or how I can help you better.
+        </p>
+    
+        <!-- CONTACT FORM -->
+        <form class="space-y-6" id="form">
+    
+          <!-- TWO COLUMN GRID -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-left text-gray-700 mb-1">Name *</label>
+              <input 
+                type="text" 
+                class="w-full border border-gray-300 py-3 px-4 bg-transparent outline-none"
+              >
+            </div>
+    
+            <div>
+              <label class="block text-left text-gray-700 mb-1">Email *</label>
+              <input 
+                type="email" 
+                class="w-full border border-gray-300 py-3 px-4 bg-transparent outline-none">
+            </div>
+          </div>
+    
+          <!-- SUBJECT -->
+          <div id="mycontact-form">
+            <label class="block text-left text-gray-700 mb-1">Subject</label>
+            <input 
+              type="text" 
+              class="w-full border border-gray-300 py-3 px-4 bg-transparent outline-none">
+          </div>
+    
+          <!-- MESSAGE -->
+          <div>
+            <label class="block text-left text-gray-700 mb-1">Message</label>
+            <textarea 
+              rows="5"
+              class="w-full border border-gray-300 py-3 px-4 bg-transparent outline-none"
+            ></textarea>
+          </div>
+    
+          <!-- BUTTON -->
+          <div class="flex justify-center pt-4">
+            <button type="submit" class="bg-[#b49e8c] text-white px-10 py-3 tracking-widest hover:bg-[#9c8a60]">
+              SEND
+            </button>
+          </div>
+        </form>
+      </section>
+      <!----email section-->
+      <div class="bg-[#9c8a60] text-sm">
+        <section class="max-w-6xl mx-auto px-6 py-20">
+    
+            <div class="grid grid-cols-1 md:grid-cols-3 items-center text-center md:text-left gap-10">
+              
+              <!-- LEFT: EMAIL -->
+              <div>
+                <h3 class="text-sm font-semibold tracking-wide text-gray-700 mb-2">
+                  MY EMAIL
+                </h3>
+                <p class="text-gray-800">info@blog.com</p>
+              </div>
+        
+              <!-- DIVIDER -->
+              <div class="hidden md:flex justify-center">
+                <div class="h-16 w-px bg-gray-400"></div>
+              </div>
+        
+              <!-- RIGHT: SOCIAL ICONS -->
+              <div class="flex flex-col items-center md:items-start">
+                <h3 class="text-sm font-semibold tracking-wide text-gray-700 mb-3">
+                  FOLLOW ME
+                </h3>
+        
+                <div class="flex space-x-6 text-gray-700 text-xl">
+                  <a href="#" class="hover:text-gray-900">
+                    <i class="fab fa-instagram"></i>
+                  </a>
+                  <a href="#" class="hover:text-gray-900">
+                    <i class="fab fa-facebook"></i>
+                  </a>
+                  <a href="#" class="hover:text-gray-900">
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                  <a href="#" class="hover:text-gray-900">
+                    <i class="fab fa-x-twitter"></i>
+                  </a>
+                </div>
+              </div>
+        
+            </div>
+        
+      </div>
+    <!------Ig section-->
+<div class="text-center mt-10 mb-6">
+    <p class="text-xl text-semibold tracking-wide text-gray-600">FOLLOW ME ON INSTAGRAM</p>
+  </div>
+  
+  <!-- IMAGE GRID -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-2 max-w-6xl mx-auto px-4">
+    <img src="img/footer-01.jpg" class="w-full h-48 object-cover" />
+    <img src="img/footer-02.jpg" class="w-full h-48 object-cover" />
+    <img src="img/footer-03.jpg" class="w-full h-48 object-cover" />
+    
+    <!-- Last image with Instagram tag -->
+    <div class="relative">
+      <img src="img/tana Travel.jpg" class="w-full h-48 object-cover" />
+      <span class="absolute bottom-3 left-3 bg-black/60 text-white text-xs px-2 py-1 rounded">
+        @sarahtana_e
+      </span>
+    </div>
+  </div>
+  
+  <!-- TEXT + SUBSCRIBE ROW -->
+  <section class="max-w-6xl mx-auto px-4 mt-16 mb-20 grid grid-cols-1 md:grid-cols-2 gap-10">
+  
+    <!-- LEFT TEXT -->
+    <div>
+      <h2 class="text-4xl font-serif font-semibold text-gray-900 leading-tight mb-4">
+        Let’s learn, explore,<br>
+        and thrive <span class="italic">together!</span>
+      </h2>
+  
+      <p class="text-gray-700 leading-relaxed">
+        Connect with 4000+ like-minded individuals and be part of a community 
+        that values growth, curiosity, and empowerment.
+      </p>
+    </div>
+  
+    <!-- RIGHT SUBSCRIBE FORM -->
+    <div class="flex flex-col justify-center" id="subscribe-form">
+      <input 
+        type="email"
+        placeholder="Add your e-mail"
+        class="border border-gray-300 w-full py-3 px-4 mb-4 outline-none focus:border-gray-500 bg-transparent"/>
+  
+      <button type="submit" class="bg-[#9a8d74] text-white py-3 tracking-widest hover:bg-[#9c8a60] ">
+        SUBSCRIBE
+      </button>
+    </div>
+    <div class="mt-10 space-x-3">
+      <a href="#" class="hover:underline">Privacy Policy</a>
+      <a href="#" class="hover:underline">Terms of Service</a>
+      <a href="#" class="hover:underline">Contact</a>
+  </div>
+  <script src="blog.js"></script>
+</body>
+</html>

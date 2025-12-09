@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechBit</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body class="bg-[#f5f1e9] justify-center-min-h-screen font-serif">
+    
+    <!--Navbar--->
+    <header class="flex justify-between item-center px-10 py-6 bg-[#f5f1e9]">
+        <h1 class="font-bold text-lg">Tech<span class="italic text-[#9c8a60]">Bit</span></h1>
+        <button class="md:hidden focus:outline-none" id="menu-toggle" aria-label="Toggle Menu">
+            <i class="fas fa-bars text-xl"></i>
+        </button>
+        <nav class="hidden md:flex space-x-8 text-sm" id="navbar">
+            <a href="Hero.html" class="hover:underline hover:text-[#9c8a60]">Home</a>
+            <a href="blog lifesytle.html" class="hover:underline hover:text-[#9c8a60]">Blog</a>
+            <a href="about.html" class="hover:underline hover:text-[#9c8a60]">About</a>
+            <a href="contact.html" class="hover:underline hover:text-[#9c8a60]">Contact</a>
+        </nav>
+        <div class="flex item-center space-x-4 hidden md:flex items-center space-x-4">
+            <a href="#"><i class="fab fa-x"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <button class="border border-gray-800 px-4 py-1 rounded text-sm hover:bg-[#9c8a60] hover:text-white">Subscribe</button>
+        </div>
+    </header>
+    <!-- Mobile Menu -->
+    <div class="hidden bg-[#f5f1e9] px-4 py-4 border-t border-gray-200 md:hidden" id="mobile-menu">
+        <nav class="flex flex-col space-y-4 text-sm">
+            <a href="Hero.html" class="hover:underline hover:text-[#9c8a60]">Home</a>
+            <a href="blog lifesytle.html" class="hover:underline hover:text-[#9c8a60]">Blog</a>
+            <a href="about.html" class="hover:underline hover:text-[#9c8a60]">About</a>
+            <a href="contact.html" class="hover:underline hover:text-[#9c8a60]">Contact</a>
+            <div class="flex justify-center space-x-4">
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <button class="border border-gray-800 px-4 py-1 rounded text-sm hover:bg-[#9c8a60] hover:text-white w-full">Subscribe</button>
+        </nav>
+    </div>
+
+    <!---Hero Section-->
+    <section class="text-center py-16">
+        <p class="uppercase text-xs tracking-widest">✦ I’m Sarah Aiyejinna ✦</p>
+            <h2 class="text-3xl md:text-4xl font-bold mt-4">Welcome to My Journey of <br> discovery and Growth</h2>
+            <p class="text-gray-600 mt-4 max-w-xl text-sm mx-auto">
+               A marketing professional passionate about exploring the world, embracing technology,
+                enhancing personal growth, and nurturing wellness.
+            </p>
+            <button class="mt-6 px-6 py-2 border border-gray-800 px-4 py-1 rounded text-sm hover:bg-[#9c8a60] hover:text-white">
+                Get Inspired
+            </button>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-8">
+                <img src="img/hero-img-01.jpg" alt="hero-img-01" class="rounded-lg shadow">
+                <img src="img/hero-img-02.jpg" alt="hero-img-02" class="rounded-lg shadow">
+                <img src="img/hero-img-03.jpg" alt="hero-img-03" class="rounded-lg shadow">
+            </div>
+    </section>
+
+    <!----Social status-->
+    <section class="text-center py-12 bg-[#e8e0d1]">
+        <h3 class="text-xl">Over <span class="text-semibold">30k People</span> In My <span class="italic">Network</span></h3>
+        <div class="flex justify-center space-x-12 mt-6 text-sm">
+            <div class="flex item-center space-x-6">
+                <i class="fab fa-instagram"><p class="font-bold p-3 space-x-3">12k +</p></i>
+                <i class="fab fa-youtube"><p class="font-bold p-3 space-x-3">8k +</p></i>
+                <i class="fab fa-linkedin"><p class="font-bold p-3 space-x-3">10k +</p></i>
+                <i class="fab fa-pinterest"><p class="font-bold p-3 space-x-3">2k +</p></i>
+            </div>
+        </div>
+    </section>
+
+    <!---Feature Blog -->
+    <section class="py-16 px-6 md:px-20">
+        <h3 class="text-center text-2xl font-semibold"> My Featured <span class="italic">Blogs</span></h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+            <!-- Blog Card-->
+             <div class="bg-white p-4 shadow rounded-lg rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300" >
+                <img src="img/post-free-01.jpg" alt="post-free-01" class="rounded-lg shadow mb-4 rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                <h4 class="mt-4 text-sm font-semibold border-gray-800">The Future of Wearable Tech: Innovations Shaping Our Lives</h4>
+                 <a href="Blog 1.html" class="text-xs mt-2 inline-block hover:underline text-center text-[#9c8a60]">Read More</a>
+            </div>
+                <div class="bg-white p-4 shadow rounded-lg mt-4 rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300">
+                    <img src="img/post-free-02.jpg" alt="post-free-02" class="rounded-lg shadow mb-4 rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                    <h4 class="mt-4 text-sm font-semibold border-gray-800">Unplugged Adventures: How Digital Detoxing Transformed My Travels</h4>
+                    <a href="Blog 2.html" class="text-xs mt-2 inline-block hover:underline text-center text-[#9c8a60]">Read More</a>
+                </div>
+                <div class="bg-white p-4 shadow rounded-lg mt-4 rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300">
+                    <img src="img/post-free-03.jpg" alt="post-free-03" class="rounded-lg shadow mb-4 rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                    <h4 class="mt-4 text-sm font-semibold border-gray-800">From Burnout to Balance: My Journey to Wellness and Productivity</h4>
+                     <a href="blog 3.html" class="text-xs mt-2 inline-block hover:underline text-center text-[#9c8a60]">Read More</a>
+                </div>
+                <!-----Button-->
+               <a href="Life sytle.html"
+                  class="mt-6 px-6 py-2 justify-center bg-[#9c8a60] text-white font-bold rounded-lg tracking-wide shadow hover:bg-[#7b694e] transition">
+                   VIEW ALL BLOGS
+               </a>
+        </div>
+    </section>
+
+    <!---Explore My Passion-->
+    <!-- Passions Section -->
+  <footer class="bg-[#e8e0d1] text-center py-10">
+    <h3 class="text-xl font-semibold">Explore My <span class="italic">Passions</span></h3>
+  </footer>
+
+  <section class="max-w-4xl mx-auto py-16 px-6 text-center md:px-20">
+    <!-----Marketing--->
+    <div class="bg-[#e8e2cf] rounded-lg shadow p-6 mb-8">
+      <div class="flex justify-center mb-4">
+        <div class="w-16 h-16 rounded-full border-4 border-[#d7cfb6] flex items-center justify-center bg-[#e8e2cf]">
+          <img src="https://img.icons8.com/ios-filled/50/6b5e41/shop.png" alt="shop Icon" class="w-8 h-8">
+        </div>
+      </div>
+      <h3 class="text-lg font-bold text-[#3e2f1c]">Marketing</h3>
+      <p class="text-gray-700 mt-2">Elevate your skills with expert strategies and industry secrets.</p>
+      </div>    
+   
+      <!-- Travel Card -->
+    <div class="bg-[#e8e2cf] rounded-lg shadow p-6 mb-8">
+      <div class="flex justify-center mb-4">
+        <div class="w-16 h-16 rounded-full border-4 border-[#d7cfb6] flex items-center justify-center bg-[#e8e2cf]">
+          <img src="https://img.icons8.com/ios-filled/50/6b5e41/world.png" alt="world" class="w-8 h-8">
+        </div>
+      </div>
+      <h3 class="text-lg font-bold text-[#3e2f1c]">Travel</h3>
+      <p class="text-gray-700 mt-2">Uncover hidden gems and travel tips for your next adventure..</p>
+    </div>
+
+    <!-- Technology Card -->
+    <div class="bg-[#e8e2cf] rounded-lg shadow p-6 mb-8">
+      <div class="flex justify-center mb-4">
+        <div class="w-16 h-16 rounded-full border-4 border-[#d7cfb6] flex items-center justify-center bg-[#e8e2cf]">
+          <img src="https://img.icons8.com/ios-filled/50/6b5e41/laptop.png" alt="Tech Icon" class="w-8 h-8">
+        </div>
+      </div>
+      <h3 class="text-lg font-bold text-[#3e2f1c]">Technology</h3>
+      <p class="text-gray-700 mt-2">Stay ahead with the latest tech trends and insights.</p>
+    </div>
+
+    <!-- Wellness Card -->
+    <div class="bg-[#e8e2cf] rounded-lg shadow p-6 mb-8">
+      <div class="flex justify-center mb-4">
+        <div class="w-16 h-16 rounded-full border-4 border-[#d7cfb6] flex items-center justify-center bg-[#e8e2cf]">
+          <img src="https://img.icons8.com/ios-filled/50/6b5e41/spa-flower.png" alt="Wellness Icon" class="w-8 h-8">
+        </div>
+      </div>
+      <h3 class="text-lg font-bold text-[#3e2f1c]">Wellness</h3>
+      <p class="text-gray-700 mt-2">Embrace health and balance in your everyday life.</p>
+    </div>
+        </div>
+       </div>
+    </section>
+    
+    <!---Latest Blog -->
+    <section class="py-16 px-6 md:px-20">
+        <h3 class="text-center text-2xl font-semibold"> My Featured <span class="italic">Blogs</span></h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+            <!-- Blog Card-->
+             <div class="bg-[#e8e2cf] p-4 shadow rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300" >
+                <img src="img/post-free-01.jpg" alt="post-free-01" class="rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                 <p class="text-sm  text-center text-[#9c8a60]">Technology</p>
+                <h4 class="mt-4 text-sm font-semibold border-gray-800">The Future of Wearable Tech: Innovations Shaping Our Lives</h4>
+                <a href="Blog 1.html" class="text-xs mt-2 inline-block hover:underline text-[#9c8a60]">Read More</a>
+                
+            </div>
+                <div class="bg-[#e8e2cf] p-4 shadow rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300">
+                    <img src="img/post-free-02.jpg" alt="post-free-02" class="rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                    <a class="text-gray-600 hover:underline" href="Technology"></a>
+                     <p class="text-sm  text-center text-[#9c8a60]">Travels</p>
+                    <h4 class="mt-4 text-sm font-semibold border-gray-800">Unplugged Adventures: How Digital Detoxing Transformed My Travels</h4>
+                    <a href="Blog 2.html" class="text-xs mt-2 inline-block hover:underline text-[#9c8a60]">Read More</a>
+                </div>
+                <div class="bg-[#e8e2cf] border-[#9c8a60] p-4 shadow rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300">
+                    <img src="img/post-free-03.jpg" alt="post-free-03" class="rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                     <p class="text-sm  text-center text-[#9c8a60]">Wellness</p>
+                    <h4 class="mt-4 text-sm font-semibold border-gray-800">From Burnout to Balance: My Journey to Wellness and Productivity</h4>
+                    <a href="blog 3.html" class="text-xs mt-2 inline-block hover:underline text-[#9c8a60]">Read More</a>
+                </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+            
+             <div class="bg-[#e8e2cf] p-4 shadow rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300" >
+                <img src="img/post-free-12.jpg" alt="" class="rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                 <p class="text-sm  text-center text-[#9c8a60]">Technology</p>
+                <h4 class="mt-4 text-sm font-semibold border-gray-800">Smart Homes: How Iot is revolutionizing
+                     Everyday living </h4>
+                       <a href="Blog 4.html" class="text-xs mt-2 inline-block hover:underline text-[#9c8a60]">Read More</a>
+            </div>
+                <div class="bg-[#e8e2cf] p-4 shadow rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300">
+                     <img src="img/post-free-11.jpg" alt="" class="rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                    <p class="text-sm  text-center text-[#9c8a60]">Technology</p>
+                    <h4 class="mt-4 text-sm font-semibold border-gray-800">Cyber security Basics: Protecting your Digital Life in 2025</h4>
+                           <a href="blog 5.html" class="text-xs mt-2 inline-block hover:underline text-[#9c8a60]">Read More</a>
+                </div>
+                <div class="bg-[#e8e2cf] p-4 shadow rounded-lg mt-4 hover:shadow-xl hover:scale-105 transition-transform duration-300">
+                    <img src="img/post-free-09.jpg" alt="" class="rounded-lg shadow mb-4 hover:opacity-90 transition duration-300">
+                     <p class="text-sm  text-center text-[#9c8a60]">Marketing</p>
+                    <h4 class="mt-4 text-sm font-semibold border-gray-800">Navigating Social Media Trends: What marketers Needs to know in 2025</h4>
+                      <a href="blog 6.html" class="text-xs mt-2 inline-block hover:underline text-[#9c8a60]">Read More</a>
+                </div>
+        </div>
+        </div>
+    </section>
+    <!-- Reader Quote -->
+            <div class="bg-[#e8e2cf] p-6 rounded-lg border border-gray-300">
+                <div class="text-4xl text-[#9c8a60] text-center font-semibold mb-4">“</div>
+                <h1 class="text-xl font-semibold text-center text-4xl mb-2">What Readers <span class="text-[#9c8a60]">Say</span></h1>
+                <p class="text-gray-700 text-center mb-4">"Sarah’s blog is a treasure trove of inspiration and insight.
+                   Her travel stories transport you to new worlds,
+                   while her tech tips and wellness advice have genuinely improved my daily routine.
+                    I always look forward to her latest posts. It’s like getting a dose of motivation straight to my inbox!"</p>
+                <p class="text-[#e8e2cf] text-center font-semibold text-georgia">Emily Thompson</p>
+            </div>
+    </section>
+    <div class="flex flex-col md:flex-row">
+            <!-- Image Section -->
+            <div class="w-full md:w-1/2 mb-4 md:mb-0 md:mr-4">
+                <img src="img/Author.jpg" alt="Sophia Ellis" class="w-400 h-auto object-cover">
+            </div>
+
+            <!-- Text Content -->
+            <div class="w-full md:w-1/2 bg-[#9c8a60] p-6 rounded-lg border border-[#e8e2cf] ">
+                <h1 class="text-6xl text-[#e8e2cf] font-bold mb-4">hi!</h1>
+                <p class="mb-4 text-montserrat text-black">
+                    I’m Sarah Aiyejinna a marketing professional passionate about exploring the world, embracing technology, enhancing personal growth, and nurturing wellness. Here, I share my adventures, insights, and tips to inspire and empower you. Whether you’re seeking travel inspiration, tech updates, self-improvement strategies, or wellness advice, you’re in the right place.
+                </p>
+                <p class="mb-4">
+                    Technology is another realm I’m deeply fascinated by. I enjoy diving into the latest innovations and understanding how they shape our lives and industries. Through my writing, I aim to demystify tech trends and provide practical insights that can enhance your daily life and career.
+                </p>
+                <p class="mb-4">
+                    This blog is more than just a collection of thoughts—it’s a community. Whether you’re here for travel tips, tech knowledge, or wellness advice, you’ll find a space that welcomes curiosity and encourages growth.
+                </p>
+                <a href="#" class="text-[#e8e2cf] hover:underline">MORE ABOUT ME</a>
+            </div>
+            </div>
+
+              <!------Ig section-->
+<div class="text-center mt-10 mb-6">
+    <p class="text-xl text-semibold tracking-wide text-gray-600">FOLLOW ME ON INSTAGRAM</p>
+  </div>
+  
+  <!-- IMAGE GRID -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-2 max-w-6xl mx-auto px-4">
+    <img src="img/footer-01.jpg" class="w-full h-48 object-cover" />
+    <img src="img/footer-02.jpg" class="w-full h-48 object-cover" />
+    <img src="img/footer-03.jpg" class="w-full h-48 object-cover" />
+    
+    <!-- Last image with Instagram tag -->
+    <div class="relative">
+      <img src="img/tana Travel.jpg" class="w-full h-48 object-cover" />
+      <span class="absolute bottom-3 left-3 bg-black/60 text-white text-xs px-2 py-1 rounded">
+        @sarahtana_e
+      </span>
+    </div>
+  </div>
+  
+  <!-- TEXT + SUBSCRIBE ROW -->
+  <section class="max-w-6xl mx-auto px-4 mt-16 mb-20 grid grid-cols-1 md:grid-cols-2 gap-10">
+  
+    <!-- LEFT TEXT -->
+    <div>
+      <h2 class="text-4xl font-serif font-semibold text-gray-900 leading-tight mb-4">
+        Let’s learn, explore,<br>
+        and thrive <span class="italic text-[#9c8a60]">together!</span>
+      </h2>
+  
+      <p class="text-gray-700 leading-relaxed">
+        Connect with 4000+ like-minded individuals and be part of a community 
+        that values growth, curiosity, and empowerment.
+      </p>
+    </div>
+  
+    <!-- RIGHT SUBSCRIBE FORM -->
+    <div class="flex flex-col justify-center" id="subscribe-form">
+      <input 
+        type="email"
+        placeholder="Add your e-mail"
+        class="border border-gray-300 w-full py-3 px-4 mb-4 outline-none focus:border-gray-500 bg-transparent"/>
+  
+      <button type="submit" class="bg-[#9a8d74] text-white py-3 tracking-widest hover:bg-[#9c8a60] ">
+        SUBSCRIBE
+      </button>
+    </div>
+    <div class="mt-10 space-x-3">
+      <a href="#" class="hover:underline">Privacy Policy</a>
+      <a href="#" class="hover:underline">Terms of Service</a>
+      <a href="#" class="hover:underline">Contact</a>
+  </div>
+</section>
+<script src="blog.js"></script>
+</body>
+</html>
